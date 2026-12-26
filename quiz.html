@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Walid Miledi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Quiz : Développement Web</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="parcours.html">Parcours</a>
+        <a href="competences.html">Compétences</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="evenements.html">Événements</a>
+        <a href="matieres.html">Matières</a>
+        <a href="passions.html">Passions</a>
+        <a href="quiz.html" aria-current="page">Quiz</a>
+        <a href="contact.html">Contact</a>
+        <a href="temoignage.html">Témoignage IIT</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Quiz HTML, CSS et JavaScript</h2>
+            <p>Répondez aux 12 questions, puis cliquez sur "Valider" pour obtenir votre note sur 20.</p>
+
+            <form id="quizForm">
+                <!-- Q1 : HTML -->
+                <div class="quizz-q">
+                    <p><strong>1. Que signifie HTML ?</strong></p>
+                    <label><input type="radio" name="q1" value="a"> HighText Markup Language</label>
+                    <label><input type="radio" name="q1" value="b"> HyperText Markup Language</label>
+                    <label><input type="radio" name="q1" value="c"> HyperText Machine Language</label>
+                </div>
+
+                <!-- Q2 : HTML -->
+                <div class="quizz-q">
+                    <p><strong>2. Quelle balise HTML définit le contenu principal d'une page ?</strong></p>
+                    <label><input type="radio" name="q2" value="a"> &lt;section&gt;</label>
+                    <label><input type="radio" name="q2" value="b"> &lt;main&gt;</label>
+                    <label><input type="radio" name="q2" value="c"> &lt;article&gt;</label>
+                </div>
+
+                <!-- Q3 : HTML -->
+                <div class="quizz-q">
+                    <p><strong>3. Quelle balise HTML permet d'insérer une image ?</strong></p>
+                    <label><input type="radio" name="q3" value="a"> &lt;src&gt;</label>
+                    <label><input type="radio" name="q3" value="b"> &lt;image&gt;</label>
+                    <label><input type="radio" name="q3" value="c"> &lt;img&gt;</label>
+                </div>
+
+                <!-- Q4 : HTML -->
+                <div class="quizz-q">
+                    <p><strong>4. Quel attribut de la balise &lt;link&gt; indique la feuille de style CSS ?</strong></p>
+                    <label><input type="radio" name="q4" value="a"> src</label>
+                    <label><input type="radio" name="q4" value="b"> href</label>
+                    <label><input type="radio" name="q4" value="c"> rel</label>
+                </div>
+
+                <!-- Q5 : CSS -->
+                <div class="quizz-q">
+                    <p><strong>5. Que signifie CSS ?</strong></p>
+                    <label><input type="radio" name="q5" value="a"> Cascading Style Sheets</label>
+                    <label><input type="radio" name="q5" value="b"> Creative Style System</label>
+                    <label><input type="radio" name="q5" value="c"> Computer Style Sheets</label>
+                </div>
+
+                <!-- Q6 : CSS -->
+                <div class="quizz-q">
+                    <p><strong>6. Quelle propriété CSS définit la couleur du texte ?</strong></p>
+                    <label><input type="radio" name="q6" value="a"> color</label>
+                    <label><input type="radio" name="q6" value="b"> text-color</label>
+                    <label><input type="radio" name="q6" value="c"> font-color</label>
+                </div>
+
+                <!-- Q7 : CSS -->
+                <div class="quizz-q">
+                    <p><strong>7. Quel sélecteur CSS cible un élément par son identifiant (id) ?</strong></p>
+                    <label><input type="radio" name="q7" value="a"> .monId</label>
+                    <label><input type="radio" name="q7" value="b"> #monId</label>
+                    <label><input type="radio" name="q7" value="c"> *monId</label>
+                </div>
+
+                <!-- Q8 : CSS -->
+                <div class="quizz-q">
+                    <p><strong>8. Quelle propriété CSS change la couleur de fond d'un élément ?</strong></p>
+                    <label><input type="radio" name="q8" value="a"> background-color</label>
+                    <label><input type="radio" name="q8" value="b"> color</label>
+                    <label><input type="radio" name="q8" value="c"> background-image</label>
+                </div>
+
+                <!-- Q9 : JavaScript -->
+                <div class="quizz-q">
+                    <p><strong>9. Quel langage rend une page web dynamique et interactive ?</strong></p>
+                    <label><input type="radio" name="q9" value="a"> HTML</label>
+                    <label><input type="radio" name="q9" value="b"> CSS</label>
+                    <label><input type="radio" name="q9" value="c"> JavaScript</label>
+                </div>
+
+                <!-- Q10 : JavaScript -->
+                <div class="quizz-q">
+                    <p><strong>10. Quel mot-clé déclare une variable modifiable en JavaScript ES6 ?</strong></p>
+                    <label><input type="radio" name="q10" value="a"> const</label>
+                    <label><input type="radio" name="q10" value="b"> let</label>
+                    <label><input type="radio" name="q10" value="c"> var_static</label>
+                </div>
+
+                <!-- Q11 : JavaScript -->
+                <div class="quizz-q">
+                    <p><strong>11. Que signifie DOM en développement web ?</strong></p>
+                    <label><input type="radio" name="q11" value="a"> Document Object Model</label>
+                    <label><input type="radio" name="q11" value="b"> Data Object Mode</label>
+                    <label><input type="radio" name="q11" value="c"> Digital Operations Management</label>
+                </div>
+
+                <!-- Q12 : JavaScript -->
+                <div class="quizz-q">
+                    <p><strong>12. Quel événement JavaScript se déclenche au clic sur un bouton ?</strong></p>
+                    <label><input type="radio" name="q12" value="a"> onclick</label>
+                    <label><input type="radio" name="q12" value="b"> onhover</label>
+                    <label><input type="radio" name="q12" value="c"> onload</label>
+                </div>
+
+                <div class="boutons-quizz">
+                    <button type="button" class="btn" id="btnValider">Valider</button>
+                    <button type="button" class="btn btn-secondaire" id="btnRecommencer">Recommencer</button>
+                </div>
+            </form>
+
+            <div id="resultat" class="card"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Walid Miledi - IIT</p>
+    </footer>
+
+    <script src="js/quiz.js"></script>
+</body>
+</html>

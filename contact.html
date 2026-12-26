@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Walid Miledi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Formulaire de Contact</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="parcours.html">Parcours</a>
+        <a href="competences.html">Compétences</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="evenements.html">Événements</a>
+        <a href="matieres.html">Matières</a>
+        <a href="passions.html">Passions</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a href="temoignage.html">Témoignage IIT</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Envoyez-moi un message</h2>
+            <p>Vous pouvez aussi m'écrire directement à <a href="mailto:walid.miledi.10@gmail.com">walid.miledi.10@gmail.com</a>.</p>
+
+            <form id="contactForm" action="https://formspree.io/f/meakvrvn" method="POST">
+                <div class="form-group">
+                    <label for="nom">Nom et prénom :</label>
+                    <input type="text" id="nom" name="nom" required placeholder="Votre nom complet">
+                    <span class="message-erreur" id="erreur-nom">Ce champ est obligatoire.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Adresse email :</label>
+                    <input type="email" id="email" name="email" required placeholder="nom@exemple.com">
+                    <span class="message-erreur" id="erreur-email">Veuillez saisir une adresse email valide.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="sujet">Sujet :</label>
+                    <input type="text" id="sujet" name="sujet" required placeholder="Sujet de votre message">
+                    <span class="message-erreur" id="erreur-sujet">Ce champ est obligatoire.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message :</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Votre message..."></textarea>
+                    <span class="message-erreur" id="erreur-message">Ce champ est obligatoire.</span>
+                </div>
+
+                <button type="submit" class="btn" id="btnEnvoyer">Envoyer le message</button>
+            </form>
+
+            <div id="messageStatut" class="card"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Walid Miledi - IIT</p>
+    </footer>
+
+    <script src="js/contact.js"></script>
+</body>
+</html>
